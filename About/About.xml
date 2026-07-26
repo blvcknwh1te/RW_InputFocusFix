@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Input Focus Fix</name>
+  <author>local</author>
+  <packageId>local.InputFocusFix</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Restores keyboard focus on RimWorld text fields when Unity IMGUI drops it during active typing (typical after the first character when a search/filter rebuilds controls). Only refocuses the same named control briefly while you type; does not pin focus if you click away, press Escape, close the window, or switch fields. Does not change trade logic or add content. Soft-compatible with Dynamic Trade Interface (which also has its own optional AutoRefocus).</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>zeracronius.dynamictradeinterface</li>
+  </loadAfter>
+</ModMetaData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InputFocusFix_SettingsCategory>Input Focus Fix</InputFocusFix_SettingsCategory>
+  <InputFocusFix_Enabled>Восстанавливать фокус поля при наборе</InputFocusFix_Enabled>
+  <InputFocusFix_EnabledTip>Если включено, кратко возвращает фокус, когда Unity IMGUI сбрасывает его во время активного ввода в именованное текстовое поле (например, при перестройке списка поиска). Не удерживает фокус при клике мимо, Escape или переключении на другое поле.</InputFocusFix_EnabledTip>
+  <InputFocusFix_DebugLogging>Отладочный лог</InputFocusFix_DebugLogging>
+  <InputFocusFix_DebugLoggingTip>Пишет в лог строки [InputFocusFix] arm/refocus/disarm.</InputFocusFix_DebugLoggingTip>
+</LanguageData>

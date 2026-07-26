@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <InputFocusFix_SettingsCategory>Input Focus Fix</InputFocusFix_SettingsCategory>
+  <InputFocusFix_Enabled>Restore text field focus while typing</InputFocusFix_Enabled>
+  <InputFocusFix_EnabledTip>When enabled, briefly restores focus if Unity IMGUI drops it during active typing in a named text field (e.g. search/filter rebuild). Does not keep focus if you click away, press Escape, or switch fields.</InputFocusFix_EnabledTip>
+  <InputFocusFix_DebugLogging>Debug logging</InputFocusFix_DebugLogging>
+  <InputFocusFix_DebugLoggingTip>Writes [InputFocusFix] arm/refocus/disarm lines to the log.</InputFocusFix_DebugLoggingTip>
+</LanguageData>
